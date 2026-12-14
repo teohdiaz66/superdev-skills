@@ -28,3 +28,8 @@
 ## Licencia
 
 MIT. Úsalas, cópialas y adáptalas libremente, con atribución. Ver `LICENSE`.
+
+---
+
+*Hechas por el equipo de **Mando** — la app que pone orden en tus tareas y tu estudio.*
+*[usomando.vercel.app](https://usomando.vercel.app) · Instagram [@mandoapp.es](https://www.instagram.com/mandoapp.es)*
